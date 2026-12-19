@@ -34,4 +34,5 @@ Montar duas redes IP interligadas por um roteador, com 4 PCs em uma rede e 1 ser
 ## Teste realizado
 Ping do PC0 para o servidor, passando pelo roteador, com resposta bem-sucedida.
 
-![Ping](ping-pc0-servidor.png)
+![Ping](ping-and-tracert-pc0-servidor.jpg)
+
