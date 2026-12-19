@@ -13,7 +13,7 @@ Montar uma rede com 4 PCs e 1 servidor em duas redes diferentes, ligadas por um 
 
 ## Teste realizado
 Ping do PC0 para o servidor com sucesso, passando pelo roteador.
-![Ping](ping-pc0-servidor.png)
+![Ping](ping-and-tracert-pc0-servidor.png)
 
 ## O que aprendi
 
