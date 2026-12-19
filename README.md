@@ -12,7 +12,7 @@ durante meus estudos no curso técnico em Telecomunicações.
 Montar duas redes IP interligadas por um roteador, com 4 PCs em uma rede e 1 servidor na outra, e validar a comunicação entre elas.
 
 ## Topologia
-![Topologia](topologia.png)
+![Topologia](projeto-01-rede-escritorio/topologia.png)
 
 ## Equipamentos
 - 4 PCs
@@ -34,5 +34,5 @@ Montar duas redes IP interligadas por um roteador, com 4 PCs em uma rede e 1 ser
 ## Teste realizado
 Ping do PC0 para o servidor, passando pelo roteador, com resposta bem-sucedida.
 
-![Ping](ping-and-tracert-pc0-servidor.jpg)
+![Ping e tracert](projeto-01-rede-escritorio/ping-and-tracert-pc0-servidor.jpg)
 
